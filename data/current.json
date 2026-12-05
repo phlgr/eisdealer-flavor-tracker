@@ -2,9 +2,34 @@
   "main": {
     "flavors": [
       {
-        "name": "Choc Cherry Cheesecake",
+        "name": "Birne Zimt",
         "tags": [],
-        "nameEnglish": "Choc Cherry Cheesecake"
+        "nameEnglish": "Pear Cinnamon"
+      },
+      {
+        "name": "Schokomousse",
+        "tags": [],
+        "nameEnglish": "Chocolate Mousse"
+      },
+      {
+        "name": "Brownie Karamell",
+        "tags": [],
+        "nameEnglish": "Brownie Caramel"
+      },
+      {
+        "name": "Schokolade",
+        "tags": [],
+        "nameEnglish": "Chocolate"
+      },
+      {
+        "name": "Strawberry Cheesecake",
+        "tags": [],
+        "nameEnglish": "Strawberry Cheesecake"
+      },
+      {
+        "name": "Oreo",
+        "tags": [],
+        "nameEnglish": "Oreo"
       },
       {
         "name": "Mango",
@@ -12,9 +37,45 @@
         "nameEnglish": "Mango"
       },
       {
-        "name": "Joghurt Himbeer Lavendel",
+        "name": "Chai Latte",
+        "tags": [
+          "vegan"
+        ],
+        "nameEnglish": "Chai Latte"
+      },
+      {
+        "name": "Erdbeere",
         "tags": [],
-        "nameEnglish": "Yogurt Raspberry Lavender"
+        "nameEnglish": "Strawberry"
+      },
+      {
+        "name": "Nougat",
+        "tags": [
+          "vegan"
+        ],
+        "nameEnglish": "Nougat"
+      },
+      {
+        "name": "Baileys",
+        "tags": [],
+        "nameEnglish": "Baileys"
+      },
+      {
+        "name": "Vanille",
+        "tags": [],
+        "nameEnglish": "Vanilla"
+      },
+      {
+        "name": "Nuss Nougat Schoko",
+        "tags": [
+          "vegan"
+        ],
+        "nameEnglish": "Nut Nougat Chocolate"
+      },
+      {
+        "name": "Lotus Cheesecake",
+        "tags": [],
+        "nameEnglish": "Lotus Cheesecake"
       },
       {
         "name": "Zitrone",
@@ -22,29 +83,48 @@
         "nameEnglish": "Lemon"
       },
       {
-        "name": "Zimtschnecke",
+        "name": "Geröstete Mandel",
         "tags": [],
-        "nameEnglish": "Cinnamon Roll"
+        "nameEnglish": "Roasted Almond"
       },
       {
-        "name": "Crunchy Peanutbutter",
+        "name": "Pumpkin Spice",
         "tags": [],
-        "nameEnglish": "Crunchy Peanut Butter"
+        "nameEnglish": "Pumpkin Spice"
+      },
+      {
+        "name": "Pistazie",
+        "tags": [],
+        "nameEnglish": "Pistachio"
+      },
+      {
+        "name": "Tiramisu",
+        "tags": [],
+        "nameEnglish": "Tiramisu"
       }
     ],
-    "lastUpdated": "2026-10-27T09:00:43.459Z"
+    "lastUpdated": "2026-12-05T09:03:40.326Z"
   },
   "buga": {
     "flavors": [
       {
-        "name": "Gebrannte Mandel",
-        "tags": [],
-        "nameEnglish": "Burnt Almond"
+        "name": "Schokomousse",
+        "tags": [
+          "vegan"
+        ],
+        "nameEnglish": "Chocolate Mousse"
       },
       {
-        "name": "Schokomousse",
+        "name": "Nougat",
+        "tags": [
+          "vegan"
+        ],
+        "nameEnglish": "Nougat"
+      },
+      {
+        "name": "Brownie Caramel",
         "tags": [],
-        "nameEnglish": "Chocolate Mousse"
+        "nameEnglish": "Brownie Caramel"
       },
       {
         "name": "Vanille",
@@ -55,8 +135,23 @@
         "name": "Lotus Cheesecake",
         "tags": [],
         "nameEnglish": "Lotus Cheesecake"
+      },
+      {
+        "name": "Salted Caramel",
+        "tags": [],
+        "nameEnglish": "Salted Caramel"
+      },
+      {
+        "name": "gebrannte Mandel",
+        "tags": [],
+        "nameEnglish": "Roasted Almond"
+      },
+      {
+        "name": "Erdbeer Tiramisu",
+        "tags": [],
+        "nameEnglish": "Strawberry Tiramisu"
       }
     ],
-    "lastUpdated": "2026-11-27T17:31:34.521Z"
+    "lastUpdated": "2026-12-05T09:03:40.328Z"
   }
 }
