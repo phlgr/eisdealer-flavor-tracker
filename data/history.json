@@ -21004,5 +21004,56 @@
         }
       ]
     }
+  },
+  {
+    "timestamp": "2026-12-06T12:30:50.528Z",
+    "buga": {
+      "flavors": [
+        {
+          "name": "Schokomousse",
+          "tags": [
+            "vegan"
+          ],
+          "nameEnglish": "Chocolate Mousse"
+        },
+        {
+          "name": "Nougat",
+          "tags": [
+            "vegan"
+          ],
+          "nameEnglish": "Nougat"
+        },
+        {
+          "name": "Brownie Caramel",
+          "tags": [],
+          "nameEnglish": "Brownie Caramel"
+        },
+        {
+          "name": "Vanille",
+          "tags": [],
+          "nameEnglish": "Vanilla"
+        },
+        {
+          "name": "Lotus Cheesecake",
+          "tags": [],
+          "nameEnglish": "Lotus Cheesecake"
+        },
+        {
+          "name": "Salted Caramel",
+          "tags": [],
+          "nameEnglish": "Salted Caramel"
+        },
+        {
+          "name": "gebrannte Mandel",
+          "tags": [],
+          "nameEnglish": "Burnt Almond"
+        },
+        {
+          "name": "Erdbeer Tiramisu",
+          "tags": [],
+          "nameEnglish": "Strawberry Tiramisu"
+        }
+      ]
+    }
   }
 ]
