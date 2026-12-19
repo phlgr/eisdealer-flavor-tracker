@@ -21055,5 +21055,108 @@
         }
       ]
     }
+  },
+  {
+    "timestamp": "2026-12-19T12:30:45.925Z",
+    "main": {
+      "flavors": [
+        {
+          "name": "Nougat Schokomousse",
+          "tags": [
+            "vegan"
+          ]
+        },
+        {
+          "name": "Oreo",
+          "tags": [
+            "vegan"
+          ]
+        },
+        {
+          "name": "Chai Latte",
+          "tags": [
+            "vegan"
+          ]
+        },
+        {
+          "name": "Spekulatius",
+          "tags": [
+            "vegan"
+          ]
+        },
+        {
+          "name": "Omas Apfelkuchen",
+          "tags": [
+            "vegan"
+          ]
+        },
+        {
+          "name": "Erdbeere",
+          "tags": [
+            "vegan"
+          ]
+        },
+        {
+          "name": "Mango",
+          "tags": [
+            "vegan"
+          ]
+        },
+        {
+          "name": "Zitrone",
+          "tags": [
+            "vegan"
+          ]
+        },
+        {
+          "name": "Vanille",
+          "tags": []
+        },
+        {
+          "name": "Schokolade",
+          "tags": []
+        },
+        {
+          "name": "Winterwaffel",
+          "tags": []
+        },
+        {
+          "name": "Crunchy Peanutbutter",
+          "tags": []
+        },
+        {
+          "name": "Baileys",
+          "tags": []
+        },
+        {
+          "name": "Brownie Karamell",
+          "tags": []
+        },
+        {
+          "name": "Pumpkin Spice",
+          "tags": []
+        },
+        {
+          "name": "Lotus Cheesecake",
+          "tags": []
+        },
+        {
+          "name": "Joghurt Walnuss",
+          "tags": [
+            "nuss"
+          ]
+        },
+        {
+          "name": "Gebrannte Mandel",
+          "tags": [
+            "nuss"
+          ]
+        },
+        {
+          "name": "Tiramisu",
+          "tags": []
+        }
+      ]
+    }
   }
 ]
