@@ -13,12 +13,7 @@ interface FlavorStats {
 }
 
 export type Rarity =
-	| "neu"
-	| "gewoehnlich"
-	| "ungewoehnlich"
-	| "selten"
-	| "episch"
-	| "legendaer";
+	"neu" | "gewoehnlich" | "ungewoehnlich" | "selten" | "episch" | "legendaer";
 
 const THRESHOLDS: { min: number; rarity: Rarity }[] = [
 	{ min: 0.8, rarity: "gewoehnlich" },
