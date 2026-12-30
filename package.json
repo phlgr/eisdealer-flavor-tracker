@@ -18,7 +18,7 @@
     "prepare": "lefthook install"
   },
   "dependencies": {
-    "@fontsource/space-grotesk": "6.0.0",
+    "@fontsource/space-grotesk": "6.0.1",
     "@plausible-analytics/tracker": "0.4.7",
     "@tailwindcss/vite": "4.3.5",
     "@tanstack/react-router": "1.172.1",

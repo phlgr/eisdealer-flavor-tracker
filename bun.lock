@@ -5,7 +5,7 @@
     "": {
       "name": "eisdealer",
       "dependencies": {
-        "@fontsource/space-grotesk": "6.0.0",
+        "@fontsource/space-grotesk": "6.0.1",
         "@plausible-analytics/tracker": "0.4.7",
         "@tailwindcss/vite": "4.3.5",
         "@tanstack/react-router": "1.172.1",
@@ -103,7 +103,7 @@
 
     "@emnapi/wasi-threads": ["@emnapi/wasi-threads@2.2.0", "", { "dependencies": { "tslib": "^2.4.0" } }, "sha512-JP7OYH38Q7+pyTAe14raZHLQIK7BDKbdwji+Xi3pcd/6QkJYQH3SX4wu6EplGrGJWRepoNzedfm0G3B9Z4e9Rw=="],
 
-    "@fontsource/space-grotesk": ["@fontsource/space-grotesk@6.0.0", "", {}, "sha512-vPGh03wfVOkIAm8FDcRx2pHdWeGcZAgMyNgs2+yPJYgKCFDtv+Dc6qJGe1yt4Iy5qD69S4GjfN8jjPdgwTRmbQ=="],
+    "@fontsource/space-grotesk": ["@fontsource/space-grotesk@6.0.1", "", {}, "sha512-wnAy4EByT3+hvfRbGhoFWUJqwiypadw+KqMK6OBS/qz+NhKRYKG5zIiEzCHrCsADFgDN9tQuk75Y9CB0Pqws1A=="],
 
     "@google/genai": ["@google/genai@3.12.0", "", { "dependencies": { "google-auth-library": "^10.3.0", "p-retry": "^4.6.2", "protobufjs": "^7.6.5", "ws": "^8.21.0" }, "peerDependencies": { "@modelcontextprotocol/sdk": "^1.25.2" }, "optionalPeers": ["@modelcontextprotocol/sdk"] }, "sha512-q3R6b2ROsL2NBT+JJkYwGdLPgrdozU9JX7qZXBfjwKWX6M6+zLI7P37etxrbR9EIHOo9UR0+kVyrIrPUq/virg=="],
 
